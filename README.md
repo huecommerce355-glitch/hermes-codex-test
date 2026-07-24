@@ -1,5 +1,9 @@
 # Hermes Codex Test
 
+## Version
+
+Current version: 1.0.0
+
 ## 运行
 
 运行程序：
