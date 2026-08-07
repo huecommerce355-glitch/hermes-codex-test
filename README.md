@@ -17,3 +17,5 @@ python3 hello.py
 ```bash
 python3 -m unittest -v
 ```
+
+`version_string()` 返回带产品名称和版本号的字符串，例如 `AI Work Platform v1.0.0`。
